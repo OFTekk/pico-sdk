@@ -11,7 +11,7 @@
 
 #ifdef __cplusplus
 
-#include <cassert>
+#include <assert.h>
 
 extern "C" {
 #else
